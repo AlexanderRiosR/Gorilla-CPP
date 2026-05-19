@@ -9,7 +9,7 @@
 using namespace std;
 string name;
 int edad;
-string holiii;
+string holi;
 // Vec2 = "Vector 2D".
 // Se usa para guardar una posicion o velocidad con dos componentes:
 // x = eje horizontal, y = eje vertical.
