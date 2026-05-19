@@ -7,7 +7,9 @@
 #include <vector>       //lista dinamicas de edificios
 
 using namespace std;
-
+string name;
+int edad;
+string holiii;
 // Vec2 = "Vector 2D".
 // Se usa para guardar una posicion o velocidad con dos componentes:
 // x = eje horizontal, y = eje vertical.
