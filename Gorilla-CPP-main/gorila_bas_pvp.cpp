@@ -221,6 +221,9 @@ private:
         viento = 0.0f;                      // MEJORA LIBRE   <-------------------------------------------------------------------
     }
 
+    void prueba(){
+        //prueba de cambio de linea 
+    }
     // Genera la ciudad con edificios de distintos anchos, alturas y colores.
     void generateBuildings() {
         buildings.clear();
